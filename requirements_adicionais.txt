@@ -1,0 +1,6 @@
+discord.py>=2.6,<3
+python-dotenv
+aiohttp
+matplotlib
+Pillow
+tzdata
